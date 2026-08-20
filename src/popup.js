@@ -7,7 +7,6 @@ let startTime = null;
 let currentAction = null;
 let stats = { deleted: 0, found: 0 };
 let actionStats = { unlikes: 0, foundLikes: 0, unreposts: 0, foundReposts: 0, repliesDeleted: 0, repliesFound: 0 };
-let statsInterval = null;
 
 /**
  * Ensures the user is on the correct profile page before performing actions.
@@ -53,7 +52,7 @@ async function ensureProfilePage(action = null) {
           } else {
             resolve(null);
           }
-        } catch (e) {
+        } catch {
           resolve(null);
         }
       }
@@ -225,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('stats').style.display = 'block';
   document.getElementById('status').textContent = 'Ready';
 
-  statsInterval = setInterval(async () => {
+  setInterval(async () => {
     if (currentAction) {
       const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
       if (!tab?.id) return;

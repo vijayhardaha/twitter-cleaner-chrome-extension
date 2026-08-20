@@ -11,4 +11,4 @@
 
 import { createConfig } from '@vijayhardaha/dev-config/eslint';
 
-export default createConfig();
+export default [...createConfig(), { files: ['src/**/*.js'], languageOptions: { globals: { chrome: 'readonly' } } }];
