@@ -83,7 +83,7 @@ async function ensureProfilePage(action = null) {
  */
 function updateStats(status) {
   const statsDiv = document.getElementById('stats');
-  statsDiv.style.display = 'block';
+  statsDiv.style.display = 'flex';
 
   const statusEl = document.getElementById('status');
   statusEl.textContent = status || 'Running';
@@ -221,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
     stopActionBtn.disabled = !disabled;
   }
 
-  document.getElementById('stats').style.display = 'block';
+  document.getElementById('stats').style.display = 'flex';
   document.getElementById('status').textContent = 'Ready';
 
   setInterval(async () => {

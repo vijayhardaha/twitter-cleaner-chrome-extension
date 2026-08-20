@@ -6,112 +6,153 @@
     <title>Twitter Auto Cleaner</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
-      rel="stylesheet"
-    />
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="popup.css" />
   </head>
 
-  <body class="bg-gray-50 text-gray-800 p-4 text-base">
-    <div class="max-w-xs mx-auto">
-      <h1 class="text-2xl font-bold mb-2 flex items-center">
-        <img src="icons/icon-256.png" alt="Twitter Cleaner" class="w-8 h-8 mr-2" />
-        <span>Twitter Cleaner</span>
-        <span class="text-sm text-gray-500 ml-2">v1.0.0</span>
-      </h1>
-      <hr class="mb-4 mt-2 border-gray-300" />
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-row">
+          <img src="icons/icon-256.png" alt="Twitter Cleaner" class="header-icon" />
+          <div class="header-text">
+            <h1 class="header-title">Twitter Cleaner <span class="header-version">v1.1.0</span></h1>
+            <div class="header-sub">
+              <span class="header-author">Created by Vijay Hardaha</span>
+              <div class="header-social">
+                <a href="https://github.com/vijayhardaha" target="blank" class="social-icon social-gray" title="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                    />
+                  </svg>
+                </a>
+                <a href="https://x.com/vijayhardaha" target="blank" class="social-icon social-black" title="X">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+                    <path
+                      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://instagram.com/vegan.vijay"
+                  target="blank"
+                  class="social-icon social-pink"
+                  title="Instagram"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
 
       <!-- Delete Tweets Section -->
-      <section class="mb-4">
-        <h2 class="font-semibold text-gray-800 mb-2">Delete Tweets</h2>
-        <div class="grid grid-cols-2 gap-2">
-          <button id="startDelete" class="button"><span class="relative z-10">Delete All Tweets</span></button>
-          <button id="startDeleteReplies" class="button"><span class="relative z-10">Delete Replies</span></button>
+      <section class="section">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2" />
+          </svg>
+          Delete Tweets
+        </h2>
+        <div class="button-grid">
+          <button id="startDelete" class="btn btn-red">
+            <span class="btn-text">Delete All Tweets</span>
+          </button>
+          <button id="startDeleteReplies" class="btn btn-orange">
+            <span class="btn-text">Delete Replies</span>
+          </button>
         </div>
       </section>
 
       <!-- Clean Activity Section -->
-      <section class="mb-4">
-        <h2 class="font-semibold text-gray-800 mb-2">Clean Activity</h2>
-        <div class="grid grid-cols-2 gap-2">
-          <button id="startUnlike" class="button"><span class="relative z-10">Unlike All Likes</span></button>
-          <button id="startUnrepost" class="button"><span class="relative z-10">Remove Reposts</span></button>
+      <section class="section">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"
+            />
+          </svg>
+          Clean Activity
+        </h2>
+        <div class="button-grid">
+          <button id="startUnlike" class="btn btn-pink">
+            <span class="btn-text">Unlike All Likes</span>
+          </button>
+          <button id="startUnrepost" class="btn btn-blue">
+            <span class="btn-text">Remove Reposts</span>
+          </button>
         </div>
       </section>
-      <section class="mb-4">
-        <h2 class="font-semibold text-gray-800 mb-2">Follow Management</h2>
-        <div class="grid grid-cols-1 gap-2">
-          <button id="startUnfollow" class="button w-full"><span class="relative z-10">Unfollow</span></button>
+
+      <!-- Follow Management Section -->
+      <section class="section">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+            <circle cx="8.5" cy="7" r="4" />
+            <line x1="18" y1="8" x2="23" y2="13" />
+            <line x1="23" y1="8" x2="18" y2="13" />
+          </svg>
+          Follow Management
+        </h2>
+        <div class="button-grid single">
+          <button id="startUnfollow" class="btn btn-purple">
+            <span class="btn-text">Unfollow</span>
+          </button>
         </div>
       </section>
 
       <!-- Stats Section -->
-      <section id="stats" class="mb-4">
-        <h2 class="font-semibold text-gray-800 mb-2">Progress</h2>
-        <div class="border-2 border-gray-500 p-4 pt-3 divide-y divide-gray-200 text-sm flex flex-col gap-1">
-          <div class="flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Status</span>
-            <span id="status" class="text-gray-800">Ready</span>
+      <section id="stats" class="section stats-section">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+          Progress
+        </h2>
+        <div class="stats-card">
+          <div class="stat-row">
+            <span class="stat-label">Status</span>
+            <span id="status" class="stat-value">Ready</span>
           </div>
-          <div class="flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Time</span>
-            <span id="timeElapsed" class="text-gray-800">0:00</span>
+          <div class="stat-row">
+            <span class="stat-label">Time</span>
+            <span id="timeElapsed" class="stat-value">0:00</span>
           </div>
-          <div id="deleteStatsGroup" class="flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Deleted</span>
-            <span id="deletedCount" class="text-gray-800">0</span>
+          <div id="deleteStatsGroup" class="stat-row">
+            <span class="stat-label">Deleted</span>
+            <span id="deletedCount" class="stat-value">0</span>
           </div>
-          <div id="foundStatsGroup" class="flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Found</span>
-            <span id="foundCount" class="text-gray-800">0</span>
+          <div id="foundStatsGroup" class="stat-row">
+            <span class="stat-label">Found</span>
+            <span id="foundCount" class="stat-value">0</span>
           </div>
-          <div id="unlikeStatsGroup" class="hidden flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Unliked</span>
-            <span id="unlikeCount" class="text-gray-800">0</span>
+          <div id="unlikeStatsGroup" class="stat-row hidden">
+            <span class="stat-label">Unliked</span>
+            <span id="unlikeCount" class="stat-value">0</span>
           </div>
-          <div id="unrepostStatsGroup" class="hidden flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Unreposted</span>
-            <span id="unrepostCount" class="text-gray-800">0</span>
+          <div id="unrepostStatsGroup" class="stat-row hidden">
+            <span class="stat-label">Unreposted</span>
+            <span id="unrepostCount" class="stat-value">0</span>
           </div>
-          <div id="repliesStatsGroup" class="hidden flex justify-between items-center pt-1">
-            <span class="font-semibold text-gray-500">Replies Deleted</span>
-            <span id="repliesDeletedCount" class="text-gray-800">0</span>
+          <div id="repliesStatsGroup" class="stat-row hidden">
+            <span class="stat-label">Replies Deleted</span>
+            <span id="repliesDeletedCount" class="stat-value">0</span>
           </div>
         </div>
       </section>
 
       <!-- Stop Button -->
-      <div class="flex justify-center">
-        <button id="stopAction" class="button w-full" disabled><span class="relative z-10">Stop</span></button>
-      </div>
-      <!-- Divider -->
-      <hr class="my-4 border-gray-300" />
-      <!-- Author Bar -->
-      <div class="flex justify-between items-center text-sm mt-2">
-        <div class="text-gray-900 font-medium">Vijay Hardaha</div>
-        <div class="flex space-x-2">
-          <a
-            href="https://github.com/vijayhardaha"
-            target="_blank"
-            class="px-2 py-1 bg-gray-900 text-white hover:bg-gray-800 text-xs font-medium"
-            >GitHub</a
-          >
-          <a
-            href="https://x.com/vijayhardaha"
-            target="_blank"
-            class="px-2 py-1 bg-black text-white hover:bg-gray-800 text-xs font-medium"
-            >X</a
-          >
-          <a
-            href="https://instagram.com/vegan.vijay"
-            target="_blank"
-            class="px-2 py-1 bg-pink-600 text-white hover:bg-pink-700 text-xs font-medium"
-            >Instagram</a
-          >
-        </div>
-      </div>
+      <button id="stopAction" class="btn btn-stop" disabled>
+        <span class="btn-text">Stop</span>
+      </button>
     </div>
 
     <script src="popup.js"></script>
