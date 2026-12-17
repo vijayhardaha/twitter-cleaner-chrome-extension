@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.3] - 2026-12-18
+
+### Fixed
+
+- Support X's new article markup by detecting authors via profile links and handle spans.
+- Update like and repost detection to use `data-engagement-action` and `aria-pressed` states.
+- Support new tweet timestamp links and dialog confirmation buttons for deletion flows.
+- Add detailed `[TwitterCleaner]` console diagnostics for DOM detection and action failures.
+
+### Changed
+
+- Redirect unrepost action to the user's `/reposts` tab before starting.
+
 ## [1.1.2] - 2026-08-21
 
 ### Changed
