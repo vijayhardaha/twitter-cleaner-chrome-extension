@@ -1,6 +1,6 @@
 {
   "name": "twitter-cleaner",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Deletes tweets, replies, likes and reposts on X/Twitter with one click",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -8,7 +8,6 @@
     "lint:fix": "eslint --fix .",
     "format": "prettier --write --log-level error .",
     "format:check": "prettier --check --log-level error .",
-    "link": "rm -rf ~/.xoxo/twitter-cleaner && ln -sf \"$(pwd)/dist\" ~/.xoxo/twitter-cleaner",
     "prepare": "husky"
   },
   "keywords": [
