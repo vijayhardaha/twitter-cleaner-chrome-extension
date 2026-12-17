@@ -12,7 +12,7 @@ let actionStats = { unlikes: 0, foundLikes: 0, unreposts: 0, foundReposts: 0, re
  * Ensures the user is on the correct profile page before performing actions.
  * Redirects to the appropriate URL based on the action type.
  *
- * @param {string|null} action - The action type: 'delete', 'unlike', 'unrepost', or 'replies'.
+ * @param {string|null} action - The action type: 'delete', 'unlike', 'unrepost', 'replies', or 'unfollow'.
  *
  * @returns {Promise<boolean>} Resolves to true if on the correct page, false otherwise.
  */
@@ -64,11 +64,13 @@ async function ensureProfilePage(action = null) {
     const path =
       action === 'unlike'
         ? `/${username}/likes`
-        : action === 'replies'
-          ? `/${username}/with_replies`
-          : action === 'unfollow'
-            ? `/${username}/following`
-            : `/${username}`;
+        : action === 'unrepost'
+          ? `/${username}/reposts`
+          : action === 'replies'
+            ? `/${username}/with_replies`
+            : action === 'unfollow'
+              ? `/${username}/following`
+              : `/${username}`;
     await chrome.tabs.update(tab.id, { url: `https://${domain}${path}` });
     return new Promise((resolve) => setTimeout(() => resolve(true), 2000));
   }
@@ -165,8 +167,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   startUnrepostBtn.addEventListener('click', async () => {
-    if (!(await ensureProfilePage())) {
-      updateStats('Redirecting to profile...');
+    if (!(await ensureProfilePage('unrepost'))) {
+      updateStats('Redirecting to reposts tab...');
       return;
     }
 
